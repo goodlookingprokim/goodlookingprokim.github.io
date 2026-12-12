@@ -38,6 +38,14 @@ cssclasses:
 ## 최근 글
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/corner-of-the-corner/2026-12-12-ai-work-design-40" class="internal">
+    <strong>2026-12-12 · AI와 함께 일하는 법을 설계하다 · 릴리스 40건</strong>
+    <span>최근 40개 Readray 노트를 다섯 가지 작업 영역으로 다시 묶어, AI와 함께 일하는 방법을 설계하는 흐름을 읽은 글입니다.</span>
+  </a>
+  <a href="https://goodlookingprokim.github.io/corner-of-the-corner/2026-12-06-ai-agent-workflows-40" class="internal">
+    <strong>2026-12-06 · AI에게 일을 맡기는 법이 달라졌다 · 릴리스 40건</strong>
+    <span>개인 AI 비서부터 에이전트 협업, 앱 개발, 문서 자동화, 3D 창작까지 Readray 노트 40개를 실제 작업 흐름으로 다시 묶은 글입니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/corner-of-the-corner/2026-10-16-ai-designs-combinations-and-boundaries-release-40" class="internal">
     <strong>2026-10-16 · AI는 도구보다 조합과 경계를 설계한다 · 릴리스 40건</strong>
     <span>최근 40개 노트를 다시 묶어, AI가 답변을 넘어 팀·개발환경·문서·시뮬레이션·보안 검증으로 넓어질 때 필요한 모델 조합과 사람의 경계를 읽은 글입니다.</span>

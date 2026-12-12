@@ -1,5 +1,5 @@
 ---
-title: "AI에게 일을 맡기는 법이 달라졌다"
+title: "2026-12-06 · AI에게 일을 맡기는 법이 달라졌다 · 릴리스 40건"
 description: "개인 AI 비서부터 에이전트 협업, 앱 개발, 문서 자동화, 3D 창작까지 Readray 최신 노트 40개를 정리했습니다."
 tags:
   - curation
@@ -7,7 +7,7 @@ tags:
   - ai-agents
   - ai-education
 created: "2026-12-06"
-modified: "2026-12-06"
+modified: "2026-12-12"
 publish: true
 cssclasses:
   - quick-note
