@@ -38,6 +38,10 @@ cssclasses:
 ## 최근 글
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/corner-of-the-corner/2026-12-19-ai-memory-collaboration-verification-40" class="internal">
+    <strong>2026-12-19 · AI가 기억하고, 협업하고, 검증하는 작업 시스템 · 릴리스 40건</strong>
+    <span>기억을 남기고 협업 경계를 나누며 결과를 검증하는 작업 시스템의 흐름으로 최신 Readray 노트 40건을 여섯 주제로 다시 묶은 글입니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/corner-of-the-corner/2026-12-12-ai-work-design-40" class="internal">
     <strong>2026-12-12 · AI와 함께 일하는 법을 설계하다 · 릴리스 40건</strong>
     <span>최근 40개 Readray 노트를 다섯 가지 작업 영역으로 다시 묶어, AI와 함께 일하는 방법을 설계하는 흐름을 읽은 글입니다.</span>
